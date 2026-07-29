@@ -1,3 +1,5 @@
+import 'dart:io';
+
 void main() {
   //===== Syntax ====
   // type variable_name;
@@ -42,6 +44,15 @@ void main() {
     final currentTime = DateTime.now();
     print("Current Time: $currentTime");
     // currentTime = DateTime(2020); // ❌ Error: value can not be change
+  }
+
+  void main() {
+    print(" Welcome to Dart!");
+
+    stdout.write("Enter your name : ");
+    var name = stdin.readLineSync();
+
+    print(" Welcome $name");
   }
 
 }
